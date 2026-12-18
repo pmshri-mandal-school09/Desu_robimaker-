@@ -1,1 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DESU_ROBOMAKER — Robotics, AI concepts, smart machines and future innovations by an independent maker.">
+  <meta name="theme-color" content="#070b14">
+  <title>DESU_ROBOMAKER | Ideas to Innovation</title>
+  <style>
+    :root{--bg:#070b14;--panel:#0e1626;--panel2:#111d31;--text:#f4f7ff;--muted:#a7b3c9;--blue:#46b5ff;--cyan:#72e3ff;--line:rgba(160,190,230,.16);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#102c4a 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,11,20,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.08em}.mark{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#3458ff);display:grid;place-items:center;color:#04101d;font-weight:1000;font-size:21px;box-shadow:0 0 28px #258eff55}.brand span{font-size:14px}.links{display:flex;gap:26px;color:var(--muted);font-size:13px;font-weight:650}.links a:hover{color:var(--cyan)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px}
+    .hero{padding:92px 0 78px;display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:center;min-height:570px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #46b5ff55;background:#46b5ff12;color:var(--cyan);padding:7px 12px;border-radius:99px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;background:#5ce1a5;border-radius:50%;box-shadow:0 0 12px #5ce1a5}
+    h1{font-size:clamp(42px,6.4vw,76px);line-height:1.02;letter-spacing:-.055em;margin:22px 0}.gradient{background:linear-gradient(90deg,#fff 8%,#78d9ff 55%,#8b9cff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:570px;color:var(--muted);font-size:17px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:800;font-size:13px;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,#42baff,#5475ff);color:#06101d;border:0;box-shadow:0 12px 35px #318cff35}.btn:hover{transform:translateY(-2px)}.btn.secondary{color:#eaf5ff;background:#ffffff08}
+    .hero-art{position:relative;min-height:380px;border:1px solid #6bbdff33;border-radius:30px;overflow:hidden;background:linear-gradient(145deg,#132b46,#0a1221 62%);box-shadow:0 30px 90px #0008}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #64caff35;border-radius:50%;width:330px;height:330px;left:50%;top:50%;transform:translate(-50%,-50%)}.hero-art:after{width:240px;height:240px}.orb{position:absolute;width:145px;height:145px;left:50%;top:48%;transform:translate(-50%,-50%);border-radius:35px;background:linear-gradient(145deg,#8ae7ff,#257aff 65%,#1b3e9a);box-shadow:0 0 70px #2c9fff88;display:grid;place-items:center;font-size:70px;color:#06152a}.orbit{position:absolute;inset:30px;border:1px dashed #72dfff55;border-radius:50%;animation:spin 24s linear infinite}.orbit i{position:absolute;width:13px;height:13px;border-radius:50%;background:#8cecff;box-shadow:0 0 18px #4bcaff;top:13%;left:13%}.chip{position:absolute;background:#081321dd;border:1px solid #70cfff55;border-radius:10px;padding:8px 11px;color:#c9f4ff;font-size:11px;font-weight:800;letter-spacing:.06em}.chip.one{top:18%;left:7%}.chip.two{right:6%;top:28%}.chip.three{bottom:15%;left:12%}.chip.four{right:9%;bottom:13%}@keyframes spin{to{transform:rotate(360deg)}}
+    section{padding:76px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.kicker{color:var(--blue);font-size:11px;letter-spacing:.16em;font-weight:900;text-transform:uppercase}.section-head h2{font-size:clamp(29px,4vw,43px);letter-spacing:-.04em;margin:7px 0 0}.section-head p{max-width:460px;color:var(--muted);font-size:14px;margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#111d30,#0b1321);border:1px solid var(--line);border-radius:19px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#53bdff66}.visual{height:180px;display:grid;place-items:center;background:radial-gradient(circle at 50% 55%,#1b5680,#101c30 58%,#0b1320);font-size:58px;position:relative}.visual:after{content:"";position:absolute;inset:13px;border:1px solid #82d9ff25;border-radius:12px}.card-body{padding:19px}.tag{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);font-weight:900}.card h3{margin:7px 0;font-size:19px}.card p{margin:0;color:var(--muted);font-size:13px}.status{display:inline-block;margin-top:15px;padding:5px 9px;border-radius:7px;background:#ffcb5a16;color:#ffd47d;font-size:10px;font-weight:800;letter-spacing:.06em}
+    .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}.about-box{padding:28px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(140deg,#13243a,#0b1320)}.big-number{font-size:56px;font-weight:950;letter-spacing:-.06em;color:var(--cyan);line-height:1}.about h2{font-size:38px;line-height:1.1;letter-spacing:-.04em;margin:10px 0 16px}.about p{color:var(--muted)}.pill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.pill{border:1px solid var(--line);background:#ffffff08;border-radius:99px;padding:7px 11px;font-size:11px;color:#dceaff;font-weight:700}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{padding:22px;border:1px solid var(--line);border-radius:16px;background:#0d1727}.step b{font-size:12px;color:var(--blue);letter-spacing:.1em}.step h3{margin:9px 0 5px}.step p{color:var(--muted);font-size:13px;margin:0}
+    .contact{border:1px solid #4ebcff44;border-radius:24px;padding:35px;background:radial-gradient(ellipse at 90% 0%,#17446a88,transparent 55%),#0d1727;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font-size:34px;line-height:1.1;margin:8px 0}.contact p{color:var(--muted);margin:0}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:#8290a8;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 48px;gap:32px}.hero-art{min-height:310px}.cards{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:12px}.contact{display:block}.contact-actions{margin-top:22px}}
+    @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 28px))}.nav{height:66px}.links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px;background:#0a1220;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}.links.open{display:flex}.menu{display:block}.brand span{font-size:12px}.hero{min-height:0;padding-top:55px}h1{font-size:47px}.lead{font-size:15px}.cards,.steps{grid-template-columns:1fr}section{padding:58px 0}.hero-art{min-height:275px}.chip{font-size:9px}.contact{padding:25px}.contact h2{font-size:29px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><div class="mark">D</div><span>DESU_ROBOMAKER</span></a>
+  <nav class="links" id="navLinks"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#ideas">Future Ideas</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+</div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Independent Robotics & Innovation</div>
+      <h1>Ideas today.<br><span class="gradient">Machines tomorrow.</span></h1>
+      <p class="lead">Welcome to DESU_ROBOMAKER — a space for robotics projects, AI-powered concepts, smart machines and experiments built with curiosity and creativity.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore Projects&nbsp; ↗</a><a class="btn secondary" href="#about">Discover the Maker</a></div>
+    </div>
+    <div class="hero-art" aria-label="Abstract robotics illustration">
+      <div class="orbit"><i></i></div><div class="orb">⚙</div>
+      <div class="chip one">ROBOTICS</div><div class="chip two">AI CONCEPTS</div><div class="chip three">SMART MACHINES</div><div class="chip four">INNOVATION</div>
+    </div>
+  </div>
 
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">01 / Work showcase</div><h2>Featured Projects</h2></div><p>Project gallery will grow as new builds, demonstrations and concept videos are added. These are starter slots ready for your content.</p></div>
+    <div class="cards">
+      <article class="card"><div class="visual">🤖</div><div class="card-body"><div class="tag">Project 01 · Robotics</div><h3>Smart Farming Robot</h3><p>A concept for a helpful farm robot with plant-care and monitoring features.</p><span class="status">CONCEPT · ADD YOUR MEDIA</span></div></article>
+      <article class="card"><div class="visual">🦾</div><div class="card-body"><div class="tag">Project 02 · Automation</div><h3>Factory Automation</h3><p>Ideas for machines that can make repetitive industrial work smarter and easier.</p><span class="status">FUTURE IDEA · ADD YOUR MEDIA</span></div></article>
+      <article class="card"><div class="visual">🚒</div><div class="card-body"><div class="tag">Project 03 · Safety</div><h3>Fire-Fighter Robot</h3><p>A robot concept designed to detect a fire and assist with a water-spray response.</p><span class="status">CONCEPT · ADD YOUR MEDIA</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="ideas"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">02 / Next generation</div><h2>Future Ideas Lab</h2></div><p>Big ideas start as sketches. This section is for planned inventions and early-stage concepts, clearly labelled before they are built.</p></div>
+    <div class="steps">
+      <div class="step"><b>IDEA 01</b><h3>Autonomous Machines</h3><p>Machines that sense their surroundings and perform tasks with less manual control.</p></div>
+      <div class="step"><b>IDEA 02</b><h3>Smart Factory Systems</h3><p>Connected machines and robotic systems for safer, more efficient production.</p></div>
+      <div class="step"><b>IDEA 03</b><h3>Robots for Everyday Work</h3><p>Practical, affordable robotics ideas that solve real problems for people.</p></div>
+    </div>
+  </div></section>
+
+  <section id="about"><div class="wrap about">
+    <div class="about-box"><div class="big-number">01</div><div class="kicker">The mission</div><h3 style="font-size:23px;margin:8px 0">Learn · Build · Improve · Share</h3><p style="font-size:13px">A maker's journey — from a simple idea to a working machine.</p></div>
+    <div><div class="kicker">03 / About the creator</div><h2>Curiosity can build the future.</h2><p>DESU_ROBOMAKER is an independent robotics portfolio created to share project ideas, prototypes, experiments and learning progress with the world.</p><p>Every project will be labelled honestly as a working prototype, in-progress build or AI-generated concept.</p><div class="pill-list"><span class="pill">Robotics</span><span class="pill">AI Concepts</span><span class="pill">Industrial Automation</span><span class="pill">Smart Farming</span><span class="pill">DIY Innovation</span></div></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker">04 / Get in touch</div><h2>Let's build what comes next.</h2><p>Have an idea, question or collaboration in mind? Connect with DESU_ROBOMAKER.</p></div><div class="contact-actions"><a class="btn primary" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a class="btn secondary" href="mailto:hello@example.com">Email</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> DESU_ROBOMAKER. All rights reserved.</span><span>Ideas to Innovation · Built with curiosity.</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
